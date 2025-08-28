@@ -1,0 +1,294 @@
+:root {
+    --padrao-largo-padding: 6em;
+    --padrao-medio-padding: 2.5em;
+    --anima: cubic-bezier(1,-0.59,0,1.05);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f003ad2;
+}
+
+#principal {
+    width: 50em;
+    min-height: 100vh;
+    position: relative;
+    margin: 1.5em auto;
+}
+
+.header__top {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #002064bd, #006eff75);
+    width: 102.8%;
+    padding: .3em;
+    border-radius: 10px ;
+    box-shadow: 5px 0px 10px 5px #0000003f;
+    margin-bottom: 0.95em;
+}
+
+.shadow {
+    box-shadow: 3px 3px 10px 0px#0000006e;
+    border-radius: 0px 0px 10px 10px;
+    width: 103.89%;
+}
+
+.logo {
+    font-size: 2.9em;
+    margin-left: .5em;
+    font-family: 'Dela Gothic One', cursive;
+    text-transform: uppercase;
+    color: rgb(216, 224, 255);
+    text-shadow: 3px 3px 15px #000000dc;
+}
+
+.opcoes {
+    margin: 4.38em 2.8em .5em 0em;
+    font-family: 'Montagu Slab', serif;
+    font-size: .7em;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 10px #000000e3;
+}
+
+ul {
+    display: flex;
+    gap: 2.15em;
+    list-style: none;
+    padding: 0;
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgb(165, 234, 255);
+    letter-spacing: .09em;
+    transition: color .7s ease-in-out .1s, font-size .7s ease-in-out .1s;
+    display: inline-block;
+}
+
+ul li a:hover {
+    color: rgba(0, 174, 255, 0.466);
+    font-size: .85em;
+}
+
+.texto__corrido {
+    padding:  var(--padrao-medio-padding)var(--padrao-medio-padding);
+    text-align: center;
+}
+
+.texto__corrido h2 {
+    font-size: 1.7em;
+    font-family: cinzel, serif;
+    background:linear-gradient(#0000005e, #2b00474f);
+    width: 40em;
+    color: rgba(193, 237, 255, 0.685);
+    display: inline-block; 
+    border-radius: 30px 0 30px 0;
+    border: 10px outset #06001a3f;
+    padding: .3em 2.5em; 
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+    box-shadow: 4px 4px 15px 5px #0000007e;
+    text-shadow: 4px 4px 10px #000000e3;
+    transition: background-color .7s ease-in-out, width .7s var(--anima);
+    opacity: 1;
+    }
+
+.texto__corrido h2:hover {
+    background-color: rgba(0, 0, 0, 0.336);
+    width: 45em;
+}
+
+.texto__corrido p {
+    font-size: 1.2em;
+    color: #e0e0e0;
+    text-align: justify;
+    text-indent: 1.5em;
+    margin-top: 6.6em;
+    text-shadow: 2px 2px 8px #000000b3;
+    letter-spacing: 0.03em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    gap: 1.5em;
+}
+
+.galeria-fotos {
+    background-color: #4f5a8054;
+    padding: var(--padrao-medio-padding);
+    border-radius: 50% 15.3em;
+    box-shadow: 3px 3px 15px 5px #0000007e;
+    transition: transform .4s var(--anima), box-shadow .2s ease-in, background-color .2s ease-in-out;
+    cursor: pointer;
+    height: 30em;
+    padding: 4em;
+    margin-top: 1.3em;
+}
+
+.galeria-fotos:hover {
+    transform: scale(.95);
+    background-color: #002e3842;
+    box-shadow: 3px 3px 20px 10px #000000ad;
+}
+
+.galeria-fotos img {
+    max-width: 20em;
+    height: auto;
+    margin-top: -4.2em;
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 3px 3px 15px 5px #00000038;
+}
+
+.galeria-titulo {
+    font-size: 1.8em;
+    text-align: center;
+    color: #6ebeffaf;
+    font-family: dela gothic one, cursive;
+    text-shadow: 3px 3px 10px #000000e3;
+    margin-top: .2em;
+}
+
+.galeria-text {
+    font-size: 1em;
+    text-align: center;
+    color: #e0e0e0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 8px #000000b3;
+    margin-top: -1em;
+    }   
+
+    .sobre {
+        background-color: #00000056;
+        background-size: cover;
+        width: 102.8%;
+        padding: .3em;
+        margin: 3em;
+        border-radius: 200% 2em;
+    }
+
+    .sobre h3 {
+        font-size: 2.5em;
+        text-align: center;
+        color: #b2caff;
+        margin-top: -1em;
+        text-shadow: 3px 3px 15px #000000e3;
+        font-family: 'Cinzel', serif;
+    }
+
+    .sobre p {
+        font-size: 1.2em;
+        color: #e0e0e0ec;
+        text-align: justify;
+        text-indent: 1.5em;
+        margin-top: 1.5em;
+        text-shadow: 2px 2px 8px #000000b3;
+        letter-spacing: 0.03em;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    .footer {
+        text-align: center;
+        background-color: #00113636;
+        color: #ffffff38;
+        width: 98.8%;
+        padding: .7em;
+        bottom: 0;
+        left: 0;
+        letter-spacing: 0.04em;
+    }
+
+    @media (max-width: 768px) {
+        #principal {
+            width: 100%;
+            height: auto;
+            margin: 0;
+        }
+
+        .header__top {
+            flex-direction: column;
+            align-items: center;
+            gap: 1em;
+            width: 100%;
+            padding: .5em 0;
+        }
+
+        .logo {
+            font-size: 2em;
+            margin: 0;
+        }
+
+        .opcoes {
+            margin: 0;
+        }
+
+        ul {
+            flex-direction: column;
+            gap: 1em;
+        }
+
+        .texto__corrido h2 {
+            font-size: 1.5em;
+            width: 90%;
+            margin-top: .2em;
+            padding: .3em 1em; 
+        }
+
+        .texto__corrido p {
+            font-size: 1em;
+            margin-top: 9em;
+            padding: 0 1em;
+        }
+
+        .fotos {
+            flex-direction: column;
+            align-items: center;
+            gap: 2em;
+            margin-bottom: 2em;
+        }
+
+        .galeria-fotos {
+            height: auto;
+            padding: 2em;
+            border-radius: 15% 5.3em;
+            margin-top: 0;
+        }
+
+        .galeria-fotos img {
+            max-width: 15em;
+            margin-top: -2.2em;
+        }
+
+        .galeria-titulo {
+            font-size: 1.5em;
+        }
+
+        .galeria-text {
+            font-size: .9em;
+            margin-top: -.5em;
+        }
+
+        .sobre {
+            width: 90%;
+            margin: 2em auto;
+            padding: 1em;
+            border-radius: 100% 1em;
+        }
+
+        .sobre h3 {
+            font-size: 2em;
+            margin-top: 0;
+        }
+
+        .sobre p {
+            font-size: 1em;
+            margin-top: 1em;
+            padding-bottom: 1em;
+        }
+
+    }
